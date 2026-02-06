@@ -1,0 +1,12 @@
+<launch>
+    <group ns="SEER1000_01">
+        <node pkg="agv_seer_status" type="update_status_common.py" name="update_status" output="screen">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        
+        <node pkg="agv_seer_status" type="check_connect_seer.py" name="check_connect_seer" output="screen" required="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+            <param name="arduino_config_file" value="$(find agv_seer_status)/config/arduino_config.yaml" />
+        </node>
+    </group>
+</launch>

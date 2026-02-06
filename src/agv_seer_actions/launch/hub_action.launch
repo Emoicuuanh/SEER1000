@@ -1,0 +1,7 @@
+<launch>
+
+    <node pkg="agv_seer_actions" type="hub_action_server.py" name="hub_action" output="screen">
+        <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+    </node>
+
+</launch>

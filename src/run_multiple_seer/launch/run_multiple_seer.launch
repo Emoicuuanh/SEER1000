@@ -1,0 +1,38 @@
+<launch>
+    <group ns="SEER1000_01">
+        <node pkg="agv_seer_status" type="update_status_common.py" name="update_status" output="screen" required="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="agv_seer_status" type="check_connect_seer.py" name="check_connect_seer" output="screen" required="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+            <param name="arduino_config_file" value="$(find agv_seer_status)/config/arduino_config.yaml" />
+        </node>
+        <!-- <node pkg="seer_adapter" type="control_system.py" name="control_system" output="screen" required="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node> -->
+        <node pkg="seer_adapter" type="mission_manager.py" name="mission_manager" output="screen" required="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="agv_seer_actions" type="move_action_server.py" name="move_action" output="screen" respawn="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="agv_seer_actions" type="hub_action_server.py" name="hub_action" output="screen" respawn="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="agv_seer_actions" type="charger_action_server.py" name="charge_action" output="screen" respawn="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="fastech_io" name="ethernet_io_1" type="ethernet_io.py" output="screen" respawn="true">
+            <rosparam file="$(find fastech_io)/cfg/ethernet_io_1.yaml" command="load" />
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+        <node pkg="agv_seer_actions" type="matehand_action_server.py" name="matehand_action" output="screen" respawn="true">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+    </group>
+    <!-- <group ns="SEER1000_02">
+        <node pkg="seer_adapter" type="control_system.py" name="control_system" output="screen">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_02.yaml" />
+        </node>
+    </group> -->
+</launch>

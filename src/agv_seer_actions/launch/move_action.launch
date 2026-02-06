@@ -1,0 +1,12 @@
+<launch>
+    <group ns="SEER1000_01">
+        <node pkg="agv_seer_actions" type="move_action_server.py" name="move_action" output="log">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+    </group>
+    <!-- <group ns="SEER1000_02">
+        <node pkg="seer_adapter" type="control_system.py" name="control_system" output="screen">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_02.yaml" />
+        </node>
+    </group> -->
+</launch>

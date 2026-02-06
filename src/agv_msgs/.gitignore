@@ -1,0 +1,5 @@
+*.pyc
+.vscode
+*.code-workspace
+patch*Zone.Identifier
+*Zone - Copy.Identifier

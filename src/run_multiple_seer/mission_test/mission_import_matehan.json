@@ -1,0 +1,17 @@
+{
+  "pick_or_place": false,
+  "position": {
+    "x": -1.961,
+    "y": 1.786,
+    "name": "pose_17564337739",
+    "ceil": 0
+  },
+  "name": "AP7",
+  "cell": 0,
+  "cart": "1",
+  "lot": "L1",
+  "waiting_position": {
+    "x": 1.933,
+    "y": 0.194
+  }
+}

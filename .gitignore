@@ -1,0 +1,23 @@
+# ROS build directories
+devel/
+build/
+install/
+logs/
+
+# Catkin/Colcon
+.catkin_workspace
+.catkin_tools/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows Zone.Identifier files
+*Zone.Identifier
+*Zone - Copy.Identifier

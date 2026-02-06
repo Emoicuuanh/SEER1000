@@ -1,0 +1,7 @@
+<launch>
+    <group ns="SEER1000_01">
+        <node pkg="agv_seer_actions" type="charger_action_server.py" name="charge_action" output="screen">
+            <param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+        </node>
+    </group>
+</launch>

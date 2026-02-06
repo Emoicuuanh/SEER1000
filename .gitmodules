@@ -1,0 +1,48 @@
+[submodule "src/agv_arduino_ros"]
+	path = src/agv_arduino_ros
+	url = git@gitlab.com:seer1000/agv_arduino_ros.git
+	branch = dev_v1
+[submodule "src/agv_common_library"]
+	path = src/agv_common_library
+	url = git@gitlab.com:seer1000/agv_common_library.git
+	branch = dev_v1
+[submodule "src/agv_msgs"]
+	path = src/agv_msgs
+	url = git@gitlab.com:seer1000/agv_msgs.git
+	branch = dev_v1
+[submodule "src/agv_seer_actions"]
+	path = src/agv_seer_actions
+	url = git@gitlab.com:seer1000/agv_seer_actions.git
+	branch = dev_v1
+[submodule "src/agv_seer_common_library"]
+	path = src/agv_seer_common_library
+	url = git@gitlab.com:seer1000/agv_seer_common_library.git
+	branch = dev_v1
+[submodule "src/agv_seer_status"]
+	path = src/agv_seer_status
+	url = git@gitlab.com:seer1000/agv_seer_status.git
+	branch = dev_v1
+[submodule "src/config_moxa"]
+	path = src/config_moxa
+	url = git@gitlab.com:seer1000/config_moxa.git
+	branch = dev_v1
+[submodule "src/fastech_io"]
+	path = src/fastech_io
+	url = git@gitlab.com:seer1000/fastech_io.git
+	branch = dev_v1
+[submodule "src/gen_map"]
+	path = src/gen_map
+	url = git@gitlab.com:seer1000/gen_map.git
+	branch = dev_v1
+[submodule "src/run_multiple_seer"]
+	path = src/run_multiple_seer
+	url = git@gitlab.com:seer1000/run_multiple_seer.git
+	branch = dev_v1
+[submodule "src/seer_adapter"]
+	path = src/seer_adapter
+	url = git@gitlab.com:seer1000/seer_adapter.git
+	branch = dev_v1
+[submodule "src/std_stamped_msgs"]
+	path = src/std_stamped_msgs
+	url = git@gitlab.com:seer1000/std_stamped_msgs.git
+	branch = dev_v1

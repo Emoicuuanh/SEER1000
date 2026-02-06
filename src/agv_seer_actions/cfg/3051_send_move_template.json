@@ -1,0 +1,16 @@
+{
+  "script_name": "syspy/goPath.py",
+  "script_args": {
+    "x": 0,
+    "y": 0,
+    "theta": 0,
+    "reachAngle": 0.005,
+    "reachDist": 0.01,
+    "backMode": 0,
+    "coordinate": "world"
+  },
+  "operation": "Script",
+  "id": "SELF_POSITION",
+  "source_id": "SELF_POSITION",
+  "task_id": "12344321"
+}

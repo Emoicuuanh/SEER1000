@@ -1,0 +1,59 @@
+from std_stamped_msgs.msg import StringStamped, EmptyStamped
+from geometry_msgs.msg import PoseStamped
+from sensor_msgs.msg import BatteryState
+
+# Initialize subscribers
+rospy.Subscriber("/robot_status", StringStamped, self._robot_status_callback, queue_size=10)
+rospy.Subscriber("/robot_mode", StringStamped, self._robot_mode_callback, queue_size=10)
+rospy.Subscriber("/robot_pose", PoseStamped, self._pose_callback, queue_size=10)
+rospy.Subscriber("/battery_status", BatteryState, self._battery_callback, queue_size=10)
+
+
+
+
+    def _pose_callback(self, msg):
+        """Callback for /robot_pose topic to update current_pose."""
+        self.current_pose = msg
+        rospy.loginfo_throttle(5, "Updated current_pose: x=%.2f, y=%.2f",
+                               self.current_pose.pose.position.x, self.current_pose.pose.position.y)
+
+    def _battery_callback(self, msg):
+        """Callback for /battery_status topic to update battery information."""
+        self.battery_percent = msg.percentage
+        self.battery_voltage = msg.voltage
+        self.battery_ampe = msg.current
+        rospy.loginfo_throttle(5, "Updated battery: percent=%.2f, voltage=%.2f, current=%.2f",
+                               self.battery_percent, self.battery_voltage, self.battery_ampe)
+    
+    def _robot_status_callback(self, msg):
+        """Callback for /robot_status topic."""
+        try:
+            status_str = msg.data.strip().upper()
+            if status_str in RobotStatus.__members__:
+                self.robot_status = RobotStatus[status_str]
+                rospy.loginfo_throttle(5, f"Robot status updated: {self.robot_status.value}")
+            else:
+                rospy.logwarn_throttle(10, f"Unknown robot status received: {status_str}")
+        except Exception as e:
+            rospy.logerr(f"Error processing robot_status message: {e}")
+
+    // dữ liệu trong robot status:
+        status: "RUNNING"
+        detail_status: "OK"
+        odom_moved: "1452"
+
+    def _robot_mode_callback(self, msg):
+        """Callback for /robot_mode topic."""
+        try:
+            mode_str = msg.data.strip().upper()
+            if mode_str in RobotMode.__members__:
+                self.robot_mode = RobotMode[mode_str]
+                rospy.loginfo_throttle(5, f"Robot mode updated: {self.robot_mode.value}")
+            else:
+                rospy.logwarn_throttle(10, f"Unknown robot mode received: {mode_str}")
+        except Exception as e:
+            rospy.logerr(f"Error processing robot_mode message: {e}")
+
+
+
+

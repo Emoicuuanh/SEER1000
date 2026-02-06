@@ -1,0 +1,92 @@
+{
+    "result": {
+        "name": "RETURN_CHARGER",
+        "desc": "",
+        "group": "Standard",
+        "actions": [
+            {
+                "name": "Move to position",
+                "type": "move",
+                "params": {
+                    "position": "pose_17570402527",
+                    "retries": 1,
+                    "distance_threshold": 0.1,
+                    "avoid_obstacle": false,
+                    "straight_and_rotate": true
+                },
+                "waypoints": [
+                    {
+                        "type": "position",
+                        "name": "pose_17570402527",
+                        "data": {
+                            "radius": 0.19445596648121935,
+                            "display": {
+                                "x": 73.11323173226268,
+                                "y": -21.4513511449901,
+                                "radius": 3.889119329624387
+                            },
+                            "next": [
+                                "pose_17570400150",
+                                "pose_17558516481"
+                            ],
+                            "road_type": "{}"
+                        },
+                        "map": "map_seer1",
+                        "createdAt": "2025-09-05T02:45:18.801Z",
+                        "updatedAt": "2025-09-05T02:45:18.801Z",
+                        "position": {
+                            "position": {
+                                "x": 0.675,
+                                "y": -0.118
+                            },
+                            "orientation": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0,
+                                "w": 1
+                            }
+                        },
+                        "objectId": "xOc70HMs6r"
+                    }
+                ],
+                "next_action_type": "docking_charger"
+            },
+            {
+                "name": "Docking to tape charger",
+                "type": "docking_charger",
+                "params": {
+                    "position": {
+                        "position": {
+                            "x": 2.82251570323182,
+                            "y": -1.118352660625004,
+                            "z": 0
+                        },
+                        "radius": 0.3121684051971103,
+                        "display": {
+                            "x": 56.450314064636395,
+                            "y": -22.367053212500082,
+                            "radius": 0.7271567567285017
+                        },
+                        "orientation": {
+                            "x": 0,
+                            "y": 0,
+                            "z": -0.02282359078526497,
+                            "w": 0.9997395277023315
+                        },
+                        "next": [
+                            "pose_17570402527"
+                        ],
+                        "road_type": "{}"
+                    }
+                },
+                "next_action_type": "This is the last action"
+            }
+        ],
+        "map": "map_seer1",
+        "createdAt": "2024-01-08T04:18:34.554Z",
+        "updatedAt": "2024-06-07T08:35:43.854Z",
+        "objectId": "Blp1gfZdlS",
+        "agv_group": "SEER_GROUP",
+        "mission_queue_id": "fBhHRxHuCX"
+    }
+}

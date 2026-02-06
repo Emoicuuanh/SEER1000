@@ -1,0 +1,302 @@
+{
+    "result": {
+      "name": "TRANSFER",
+      "desc": "",
+      "group": "Standard",
+      "actions": [
+        {
+          "name": "Move to position pose_17558516537",
+          "type": "move",
+          "params": {
+            "position": "pose_17558516537"
+          },
+          "waypoints": [
+            {
+              "type": "position",
+              "name": "pose_17570400150",
+              "data": {
+                "radius": 0.3121684051971103,
+                "display": {
+                  "x": 56.450314064636395,
+                  "y": -22.367053212500082,
+                  "radius": 0.7271567567285017
+                },
+                "next": ["pose_17570402527"],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-09-05T02:45:18.784Z",
+              "updatedAt": "2025-09-06T04:36:03.798Z",
+              "position": {
+                "position": {
+                  "x": 5.667894542949438,
+                  "y": -1.6133888318962606
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -0.02282359078526497,
+                  "w": 0.9997395277023315
+                }
+              },
+              "objectId": "mZ2lwsPdCW"
+            },
+            {
+              "type": "position",
+              "name": "pose_17570402527",
+              "data": {
+                "radius": 0.19445596648121935,
+                "display": {
+                  "x": 73.11323173226268,
+                  "y": -21.4513511449901,
+                  "radius": 3.889119329624387
+                },
+                "next": ["pose_17570400150", "pose_17558516481"],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-09-05T02:45:18.801Z",
+              "updatedAt": "2025-09-08T02:35:10.480Z",
+              "position": {
+                "position": {
+                  "x": 5.459835266943801,
+                  "y": -0.37627716979624637
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -0.639573335647583,
+                  "w": 0.768730103969574
+                }
+              },
+              "objectId": "xOc70HMs6r"
+            },
+            {
+              "type": "position",
+              "name": "pose_17558516481",
+              "data": {
+                "radius": 0.3331256798210527,
+                "display": {
+                  "x": -0.840522277968617,
+                  "y": 0.4826937730899772,
+                  "radius": 5.81457019783637
+                },
+                "next": [
+                  "pose_17558516537",
+                  "pose_17561083569",
+                  "pose_17564337715",
+                  "pose_17570402527"
+                ],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-08-22T08:37:46.666Z",
+              "updatedAt": "2025-09-06T04:36:03.673Z",
+              "position": {
+                "position": {
+                  "x": 4.3133632236417805,
+                  "y": 0.1718080959796666
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0,
+                  "w": 1
+                }
+              },
+              "objectId": "GHlttEGCUF"
+            },
+            {
+              "type": "position",
+              "name": "pose_17558516537",
+              "data": {
+                "radius": 0.24974293986027238,
+                "display": {
+                  "x": 99.3470422610841,
+                  "y": -82.653320950737,
+                  "radius": 4.994858797205447
+                },
+                "next": ["pose_17558516481", "AP11"],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-08-22T08:37:46.683Z",
+              "updatedAt": "2025-09-08T02:59:04.973Z",
+              "position": {
+                "position": {
+                  "x": 6.03751906104786,
+                  "y": 1.3521735287565535
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0.05450572818517685,
+                  "w": 0.9985134601593018
+                }
+              },
+              "objectId": "3kCEncMRS1"
+            }
+          ],
+          "next_action_type": "hub"
+        },
+        {
+          "name": "Take cart 1 from hub HUB1 at ceil 0",
+          "type": "hub",
+          "params": {
+            "pick_or_place": true,
+            "position": {
+              "x": 7.935225794680993,
+              "y": 1.5661066264975787,
+              "name": "AP11",
+              "ceil": 0
+            },
+            "name": "HUB1",
+            "cell": 0,
+            "cart": "1",
+            "lot": "L1",
+            "invert": false,
+            "waiting_position": {
+              "x": 6.03751906104786,
+              "y": 1.3521735287565535
+            }
+          },
+          "next_action_type": "move"
+        },
+        {
+          "name": "Move to position pose_17561083569",
+          "type": "move",
+          "params": {
+            "position": "pose_17561083569"
+          },
+          "waypoints": [
+            {
+              "type": "position",
+              "name": "pose_17558516537",
+              "data": {
+                "radius": 0.24974293986027238,
+                "display": {
+                  "x": 99.3470422610841,
+                  "y": -82.653320950737,
+                  "radius": 4.994858797205447
+                },
+                "next": ["pose_17558516481", "AP11"],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-08-22T08:37:46.683Z",
+              "updatedAt": "2025-09-08T02:59:04.973Z",
+              "position": {
+                "position": {
+                  "x": 6.03751906104786,
+                  "y": 1.3521735287565535
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0.05450572818517685,
+                  "w": 0.9985134601593018
+                }
+              },
+              "objectId": "3kCEncMRS1"
+            },
+            {
+              "type": "position",
+              "name": "pose_17558516481",
+              "data": {
+                "radius": 0.3331256798210527,
+                "display": {
+                  "x": -0.840522277968617,
+                  "y": 0.4826937730899772,
+                  "radius": 5.81457019783637
+                },
+                "next": [
+                  "pose_17558516537",
+                  "pose_17561083569",
+                  "pose_17564337715",
+                  "pose_17570402527"
+                ],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-08-22T08:37:46.666Z",
+              "updatedAt": "2025-09-06T04:36:03.673Z",
+              "position": {
+                "position": {
+                  "x": 4.3133632236417805,
+                  "y": 0.1718080959796666
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0,
+                  "w": 1
+                }
+              },
+              "objectId": "GHlttEGCUF"
+            },
+            {
+              "type": "position",
+              "name": "pose_17561083569",
+              "data": {
+                "radius": 0.2451806982333,
+                "display": {
+                  "x": 56.40220004903512,
+                  "y": -27.747866925208086,
+                  "radius": 4.9036139646659995
+                },
+                "next": ["AP8", "pose_17558516481"],
+                "road_type": "{}"
+              },
+              "map": "map_seer1",
+              "createdAt": "2025-08-25T07:53:03.451Z",
+              "updatedAt": "2025-09-08T02:59:04.995Z",
+              "position": {
+                "position": {
+                  "x": 2.866327950240816,
+                  "y": 0.5807168267053712
+                },
+                "orientation": {
+                  "x": 0,
+                  "y": 0,
+                  "z": -0.9954932928085327,
+                  "w": 0.09483195096254349
+                }
+              },
+              "objectId": "cICKnK6vmR"
+            }
+          ],
+          "next_action_type": "hub"
+        },
+        {
+          "name": "Push cart 1 to hub HUB2 at ceil 0",
+          "type": "hub",
+          "params": {
+            "pick_or_place": false,
+            "position": {
+              "x": 1.4032822698158005,
+              "y": 0.3825174120261622,
+              "name": "AP8",
+              "ceil": 0
+            },
+            "name": "HUB2",
+            "cell": 0,
+            "cart": "1",
+            "lot": "L1",
+            "invert": false,
+            "waiting_position": {
+              "x": 2.866327950240816,
+              "y": 0.5807168267053712
+            }
+          },
+          "next_action_type": "This is the last action"
+        }
+      ],
+      "map": "map_seer1",
+      "createdAt": "2023-01-27T03:40:13.471Z",
+      "updatedAt": "2023-02-25T09:40:39.820Z",
+      "objectId": "DElfqp21u4",
+      "agv_group": "SEER_GROUP",
+      "mission_queue_id": "d7YtuqGVBD"
+    }
+  }
+  

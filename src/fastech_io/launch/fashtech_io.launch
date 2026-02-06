@@ -1,0 +1,7 @@
+<launch>
+	<node pkg="fastech_io" name="ethernet_io_1" type="ethernet_io.py" output="screen">
+		<!-- <rosparam file="$(find fastech_io)/cfg/ethernet_io_1.yaml" command="load"/> -->
+		<rosparam file="$(find fastech_io)/cfg/ethernet_io_1.yaml" command="load" />
+		<param name="robot_config_file" value="$(find seer_adapter)/config/robot_config_seer1000_01.yaml" />
+	</node>
+</launch>
